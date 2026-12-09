@@ -1,16 +1,72 @@
-## Hi there 👋
+# Hi, I'm Davian Cabral 👋
 
-<!--
-**davianc17/davianc17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student at the University of Rhode Island  
+Cook-Cohen Scholar | Honors Program | IT Student Technician
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing a B.S. in Computer Science at URI
+- 🔐 Interested in cybersecurity, AI, and software development
+- 💻 Audio Visual Student Technician at URI IT Services
+- 🤝 Leadership Institute Peer Leader
+- 🌎 Bilingual in English and Spanish
+- 🔍 Seeking Summer 2027 technology internships
+
+## Technical Skills
+
+**Programming Languages**
+- C++, Python, Java
+
+**Operating Systems**
+- Windows, macOS
+
+**Hardware & Networking**
+- Raspberry Pi
+- PC Assembly and Hardware Diagnostics
+- Network Troubleshooting
+- Audiovisual Systems
+
+**Areas of Interest**
+- Cybersecurity
+- Artificial Intelligence
+- Software Engineering
+- Embedded Systems
+
+## Featured Projects
+
+### EchoClip — Wearable Speech Recognition Glasses
+An assistive technology prototype designed to convert spoken
+language into readable captions.
+
+Technologies: Python, Raspberry Pi Zero 2 W, OLED, Vosk
+
+### Magnetic Pendulum Simulation
+A computational simulation exploring chaos theory and
+sensitive dependence on initial conditions.
+
+Technologies: Julia, Mathematical Modeling, Data Visualization
+
+### Interactive Campus AI Usage Map
+An interactive visualization examining how university
+students use artificial intelligence across campus.
+
+Technologies: HTML, CSS, JavaScript, Data Analysis
+
+## Professional Experience
+
+- Audio Visual Student Technician — URI IT Services
+- Peer Leader — URI Leadership Institute
+- Former Rhode Island FBLA State Treasurer
+
+## Education
+
+University of Rhode Island | 2026–2030
+
+- B.S. in Computer Science
+- Intended Accelerated Master's in Cybersecurity
+- Cook-Cohen Scholar
+- Honors Program
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/davian-cabral)
