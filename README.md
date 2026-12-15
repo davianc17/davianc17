@@ -12,6 +12,25 @@ Cook-Cohen Scholar | Honors Program | IT Student Technician
 - 🌎 Bilingual in English and Spanish
 - 🔍 Seeking Summer 2027 technology internships
 
+## Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [AI Across URI](https://github.com/davianc17/uri-ai-campus-map) | Interactive campus AI usage map based on survey data from 50 students | HTML, CSS, JavaScript |
+| [Magnetic Pendulum Simulation](https://github.com/davianc17/magnetic-pendulum-simulation) | Computational simulation exploring chaotic dynamics and sensitivity to initial conditions | Python, NumPy, SciPy, Matplotlib |
+| [EchoClip](https://github.com/davianc17/echoclip) | Experimental wearable speech recognition prototype | Python, Raspberry Pi, Vosk |
+
+## Currently Seeking
+
+Summer 2027 internships in cybersecurity, software engineering,
+artificial intelligence, and information technology.
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/davian-cabral/)
+- [Live Campus Map](https://davianc17.github.io/uri-ai-campus-map/)
+- Email: davian.cabral@uri.edu
+
 ## Technical Skills
 
 **Programming Languages**
