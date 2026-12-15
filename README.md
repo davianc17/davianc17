@@ -1,4 +1,4 @@
-# Hi, I'm Davian Cabral 👋
+# Hi, I'm Davian Cabral
 
 Computer Science Student at the University of Rhode Island  
 Cook-Cohen Scholar | Honors Program | IT Student Technician
