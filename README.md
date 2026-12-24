@@ -61,4 +61,42 @@ A virtualized enterprise environment supporting identity management, system admi
 | Enterprise Infrastructure | Active Directory, Group Policy, DNS, SMB, NTFS, TCP/IP, SSH |
 | Operating Systems | Windows, Windows Server, Ubuntu Linux, macOS |
 | Artificial Intelligence | Ollama, local LLM inference, structured AI output, prompt engineering |
-| Data Analysis
+| Data Analysis | NumPy, SciPy, Matplotlib, numerical simulation, data visualization |
+| Development Tools | Git, GitHub, Visual Studio Code, Jupyter Notebook, VMware Workstation Pro |
+| Hardware and IT | Raspberry Pi, audiovisual systems, hardware diagnostics, technical troubleshooting |
+
+## Education
+
+**University of Rhode Island**
+
+Bachelor of Science in Computer Science | 2026–2030
+
+- GPA: 3.95/4.00
+- Honors Program
+- Cook-Cohen Scholar
+- Minors in Leadership Studies and Spanish
+- Intended accelerated master's degree in Cybersecurity
+
+## Experience and Leadership
+
+- **IT Student Technician** — University of Rhode Island Information Technology Services
+- **Leadership Institute Peer Leader** — University of Rhode Island
+- **Cybersecurity Club Member** — University of Rhode Island
+- **Student Organization Leadership Consultant (SOLC) Participant**
+- **Former Rhode Island FBLA State Treasurer**
+
+## Currently Learning
+
+- Data structures and algorithms
+- Cybersecurity operations and detection engineering
+- Enterprise networking and cloud infrastructure
+- Software architecture and automated testing
+- Applied artificial intelligence
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/davian-cabral/)
+- [GitHub](https://github.com/davianc17)
+- [Interactive URI Campus Map](https://davianc17.github.io/uri-ai-campus-map/)
+
+Open to internship opportunities, technical collaboration, and professional connections.
