@@ -39,7 +39,7 @@ Bachelor of Science in Computer Science | 2026–2030
 
 ### Sentinel AI — AI-Assisted Security Operations
 
-[View Repository](https://github.com/davianc17/sentinel-ai)
+[View Repository](https://github.com/davianc17/sentinel-ai) | [Watch Video Demonstration](https://www.youtube.com/watch?v=to7COcyVQFg)
 
 ![Sentinel AI Dashboard](https://raw.githubusercontent.com/davianc17/sentinel-ai/main/screenshots/dashboard.png)
 
