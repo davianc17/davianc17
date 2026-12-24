@@ -8,6 +8,33 @@ I'm interested in cybersecurity, artificial intelligence, and software engineeri
 
 Currently seeking **Summer 2027 internship opportunities** in cybersecurity, software engineering, and information technology.
 
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | C++, Python, Java, PowerShell, JavaScript, TypeScript |
+| Software Development | React, FastAPI, REST APIs, HTML, CSS |
+| Databases | SQLite |
+| Cybersecurity | Wazuh SIEM, security monitoring, alert triage, incident investigation, file integrity monitoring, MITRE ATT&CK |
+| Enterprise Infrastructure | Active Directory, Group Policy, DNS, SMB, NTFS, TCP/IP, SSH |
+| Operating Systems | Windows, Windows Server, Ubuntu Linux, macOS |
+| Artificial Intelligence | Ollama, local LLM inference, structured AI output, prompt engineering |
+| Data Analysis | NumPy, SciPy, Matplotlib, numerical simulation, data visualization |
+| Development Tools | Git, GitHub, Visual Studio Code, Jupyter Notebook, VMware Workstation Pro |
+| Hardware and IT | Raspberry Pi, audiovisual systems, hardware diagnostics, technical troubleshooting |
+
+## Education
+
+**University of Rhode Island**
+
+Bachelor of Science in Computer Science | 2026–2030
+
+- GPA: 3.95/4.00
+- Honors Program
+- Cook-Cohen Scholar
+- Minors in Leadership Studies and Spanish
+- Intended accelerated master's degree in Cybersecurity
+
 ## Featured Projects
 
 ### Sentinel AI — AI-Assisted Security Operations
@@ -49,33 +76,6 @@ A virtualized enterprise environment supporting identity management, system admi
 | [AI Across URI](https://github.com/davianc17/uri-ai-campus-map) | Interactive campus map visualizing student AI usage across university environments. | JavaScript, HTML, CSS |
 | [Magnetic Pendulum Simulation](https://github.com/davianc17/magnetic-pendulum-simulation) | Computational simulation exploring chaotic motion and basins of attraction. | Python, NumPy, SciPy, Matplotlib |
 | [EchoClip](https://github.com/davianc17/echoclip) | Exploratory wearable assistive technology prototype using offline speech recognition. | Python, Raspberry Pi, Vosk |
-
-## Technical Skills
-
-| Category | Technologies |
-|---|---|
-| Programming | C++, Python, Java, PowerShell, JavaScript, TypeScript |
-| Software Development | React, FastAPI, REST APIs, HTML, CSS |
-| Databases | SQLite |
-| Cybersecurity | Wazuh SIEM, security monitoring, alert triage, incident investigation, file integrity monitoring, MITRE ATT&CK |
-| Enterprise Infrastructure | Active Directory, Group Policy, DNS, SMB, NTFS, TCP/IP, SSH |
-| Operating Systems | Windows, Windows Server, Ubuntu Linux, macOS |
-| Artificial Intelligence | Ollama, local LLM inference, structured AI output, prompt engineering |
-| Data Analysis | NumPy, SciPy, Matplotlib, numerical simulation, data visualization |
-| Development Tools | Git, GitHub, Visual Studio Code, Jupyter Notebook, VMware Workstation Pro |
-| Hardware and IT | Raspberry Pi, audiovisual systems, hardware diagnostics, technical troubleshooting |
-
-## Education
-
-**University of Rhode Island**
-
-Bachelor of Science in Computer Science | 2026–2030
-
-- GPA: 3.95/4.00
-- Honors Program
-- Cook-Cohen Scholar
-- Minors in Leadership Studies and Spanish
-- Intended accelerated master's degree in Cybersecurity
 
 ## Experience and Leadership
 
