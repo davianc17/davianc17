@@ -1,10 +1,10 @@
-# Hi, I'm Davian Cabral 👋
+# Hi, I'm Davian Cabral 
 
 **Computer Science Honors Student | University of Rhode Island**
 
 Cook-Cohen Scholar · IT Student Technician · 3.95/4.00 GPA
 
-I'm interested in cybersecurity, artificial intelligence, software engineering, and enterprise technology. I enjoy building practical systems that combine software development, infrastructure, automation, and security.
+I'm interested in cybersecurity, artificial intelligence, and software engineering.
 
 Currently seeking **Summer 2027 internship opportunities** in cybersecurity, software engineering, and information technology.
 
