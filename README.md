@@ -1,75 +1,64 @@
-
 # Hi, I'm Davian Cabral 👋
 
-Computer Science Honors Student at the University of Rhode Island  
-Cook-Cohen Scholar | IT Student Technician | 3.95/4.00 GPA
+**Computer Science Honors Student | University of Rhode Island**
 
-## About Me
+Cook-Cohen Scholar · IT Student Technician · 3.95/4.00 GPA
 
-- 🎓 Pursuing a B.S. in Computer Science with minors in Leadership Studies and Spanish
-- 🔐 Interested in cybersecurity, artificial intelligence, and software engineering
-- 💻 Audio Visual Student Technician at URI IT Services
-- 🤝 Leadership Institute Peer Leader
-- 🌎 Bilingual in English and Spanish
-- 🔍 Seeking Summer 2027 technology internships
+I'm interested in cybersecurity, artificial intelligence, software engineering, and enterprise technology. I enjoy building practical systems that combine software development, infrastructure, automation, and security.
 
-## Currently Working On
-
-### [Sentinel — Enterprise Cybersecurity Lab](https://github.com/davianc17/enterprise-security-lab)
-
-Building a simulated enterprise IT environment to develop practical experience in system administration, cybersecurity operations, and security automation.
-
-**Current accomplishments:**
-- Deployed virtualized Windows Server, Windows 11, and Linux systems
-- Configured Active Directory, DNS, and domain-joined workstations
-- Implemented organizational units, security groups, and centralized Group Policy
-- Developed PowerShell automation for employee provisioning
-
-**Upcoming development:** SIEM deployment, centralized security monitoring, Python automation, and an AI-assisted security operations application.
+Currently seeking **Summer 2027 internship opportunities** in cybersecurity, software engineering, and information technology.
 
 ## Featured Projects
 
+### Sentinel AI — AI-Assisted Security Operations
+
+[View Repository](https://github.com/davianc17/sentinel-ai)
+
+![Sentinel AI Dashboard](https://raw.githubusercontent.com/davianc17/sentinel-ai/main/screenshots/dashboard.png)
+
+A full-stack security operations application that transforms Wazuh security findings into structured, AI-assisted investigations using locally hosted large language models.
+
+- Developed a React and TypeScript security operations dashboard.
+- Implemented a Python and FastAPI backend with SQLite persistence.
+- Built security alert normalization and duplicate detection.
+- Integrated local Qwen3 8B inference through Ollama.
+- Implemented investigation history, evidence-based risk assessments, and incident report export.
+- Added security reference knowledge to improve contextual interpretation of selected findings.
+
+**Technologies:** Python, FastAPI, React, TypeScript, SQLite, Ollama, Wazuh
+
+### Enterprise Security Lab
+
+[View Repository](https://github.com/davianc17/enterprise-security-lab)
+
+A virtualized enterprise environment supporting identity management, system administration, centralized security monitoring, and incident investigation.
+
+- Deployed four virtual machines using VMware Workstation Pro.
+- Configured Active Directory, DNS, organizational units, and Group Policy.
+- Automated provisioning of 25 fictional employee accounts across four departments using PowerShell.
+- Implemented and validated departmental SMB and NTFS access controls.
+- Deployed Wazuh SIEM and enrolled three Windows and Linux endpoints.
+- Investigated four representative security scenarios and integrated exported findings with Sentinel AI.
+
+**Technologies:** Windows Server 2025, Windows 11, Ubuntu Server, Active Directory, PowerShell, VMware, Wazuh
+
+### Additional Projects
+
 | Project | Description | Technologies |
 |---|---|---|
-| [Enterprise Security Lab](https://github.com/davianc17/enterprise-security-lab) | Simulated enterprise cybersecurity environment and foundation for Sentinel AI | PowerShell, Active Directory, VMware, Linux |
-| [AI Across URI](https://github.com/davianc17/uri-ai-campus-map) | Interactive campus map visualizing AI usage based on survey data from 50 students | HTML, CSS, JavaScript |
-| [Magnetic Pendulum Simulation](https://github.com/davianc17/magnetic-pendulum-simulation) | Computational physics simulation exploring chaotic dynamics and sensitivity to initial conditions | Python, NumPy, SciPy, Matplotlib |
-| [EchoClip](https://github.com/davianc17/echoclip) | Experimental assistive technology prototype implementing offline speech recognition | Python, Raspberry Pi, Vosk |
+| [AI Across URI](https://github.com/davianc17/uri-ai-campus-map) | Interactive campus map visualizing student AI usage across university environments. | JavaScript, HTML, CSS |
+| [Magnetic Pendulum Simulation](https://github.com/davianc17/magnetic-pendulum-simulation) | Computational simulation exploring chaotic motion and basins of attraction. | Python, NumPy, SciPy, Matplotlib |
+| [EchoClip](https://github.com/davianc17/echoclip) | Exploratory wearable assistive technology prototype using offline speech recognition. | Python, Raspberry Pi, Vosk |
 
 ## Technical Skills
 
-| Category | Technologies & Skills |
+| Category | Technologies |
 |---|---|
-| Programming | C++, Python, Java, PowerShell |
-| Web Development | HTML, CSS, JavaScript |
-| Operating Systems | Windows, macOS, Windows Server, Ubuntu Linux |
-| Infrastructure & Security | Active Directory, Group Policy, DNS, Virtual Networking, VMware Workstation |
-| Development Tools | Git, GitHub, VS Code, Jupyter Notebook, Google Colab |
-| Hardware & IT | Raspberry Pi, Hardware Diagnostics, Network Troubleshooting, Audiovisual Systems |
-| Data & Computing | NumPy, SciPy, Matplotlib, Computational Modeling, Data Visualization |
-
-## Education
-
-**University of Rhode Island | 2026–2030**
-
-- B.S. in Computer Science
-- GPA: 3.95/4.00
-- Cook-Cohen Scholar
-- Honors Program
-- Minors: Leadership Studies and Spanish
-- Intended Accelerated Master's in Cybersecurity
-
-## Experience & Leadership
-
-- Audio Visual Student Technician — URI IT Services
-- Peer Leader — URI Leadership Institute
-- Member — URI Cybersecurity Club
-- Former Rhode Island FBLA State Treasurer
-
-## Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/davian-cabral/)
-- [Live Campus Map](https://davianc17.github.io/uri-ai-campus-map/)
-- Email: davian.cabral@uri.edu
-
-Open to Summer 2027 internship opportunities in cybersecurity, software engineering, artificial intelligence, and information technology.
+| Programming | C++, Python, Java, PowerShell, JavaScript, TypeScript |
+| Software Development | React, FastAPI, REST APIs, HTML, CSS |
+| Databases | SQLite |
+| Cybersecurity | Wazuh SIEM, security monitoring, alert triage, incident investigation, file integrity monitoring, MITRE ATT&CK |
+| Enterprise Infrastructure | Active Directory, Group Policy, DNS, SMB, NTFS, TCP/IP, SSH |
+| Operating Systems | Windows, Windows Server, Ubuntu Linux, macOS |
+| Artificial Intelligence | Ollama, local LLM inference, structured AI output, prompt engineering |
+| Data Analysis
