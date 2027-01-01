@@ -4,7 +4,7 @@
 
 **Cook-Cohen Scholar · IT Student Technician · 3.95/4.00 GPA**
 
-I'm interested in cybersecurity, artificial intelligence, and software engineering, with a particular focus on security automation, enterprise infrastructure, and building reliable software systems.
+I'm interested in cybersecurity, artificial intelligence, and software engineering, with a particular focus on security automation, enterprise infrastructure, and building reliable software systems. My engineering portfolio includes three published v1.0.0 projects spanning cybersecurity operations, network monitoring, and enterprise infrastructure. Together, they include 274 passing automated tests, seven successful hosted CI jobs, and documented acceptance testing.
 
 Currently seeking **Summer 2027 internship opportunities** in cybersecurity, software engineering, and information technology.
 
